@@ -1,0 +1,20 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "./scripts/detect-phase-artifacts.sh",
+        "windows": "powershell -ExecutionPolicy Bypass -File scripts\\detect-phase-artifacts.ps1",
+        "timeout": 10
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "./scripts/on-review-done.sh",
+        "windows": "powershell -ExecutionPolicy Bypass -File scripts\\on-review-done.ps1",
+        "timeout": 10
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "copilot-design-reviewer",
+  "description": "Quality gatekeeper that evaluates UI/UX lifecycle phase artifacts with scored verdicts and actionable feedback. Part of the sdd-vscode-agents collection.",
+  "version": "1.0.0",
+  "author": { "name": "SufficientDaikon" },
+  "license": "MIT",
+  "homepage": "https://github.com/SufficientDaikon/copilot-design-reviewer",
+  "repository": "https://github.com/SufficientDaikon/copilot-design-reviewer",
+  "keywords": [
+    "design-review",
+    "quality-gate",
+    "ui-ux",
+    "lifecycle",
+    "accessibility"
+  ],
+  "category": "Design",
+  "tags": ["sdd-vscode-agents"],
+  "agents": "agents/",
+  "hooks": "hooks.json"
+}
