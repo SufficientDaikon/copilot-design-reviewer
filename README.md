@@ -1,70 +1,63 @@
+<div align="center">
+
+<img src="https://img.shields.io/badge/VS%20Code%20Copilot%20Agent-Design%20Reviewer-A177FE?style=for-the-badge&logo=github-copilot&logoColor=white" />
+
 # copilot-design-reviewer
 
-> **Part of [sdd-vscode-agents](https://github.com/SufficientDaikon/sdd-vscode-agents)** — install the full collection for the complete SDD pipeline + UI/UX lifecycle.
+*Evaluates UI/UX lifecycle phase artifacts against quality criteria.*
 
-A VS Code Copilot agent plugin that reviews UI/UX design lifecycle artifacts against phase-specific criteria and best practices.
+[![Part of SDD Agent Suite](https://img.shields.io/badge/Part%20of-SDD%20Agent%20Suite-A177FE?style=flat-square)](https://github.com/SufficientDaikon/sdd-vscode-agents)
 
-## What it does
+</div>
 
-The **design-reviewer** agent acts as a quality gate between lifecycle phases:
-- Reviews each phase artifact against phase-specific criteria
-- Scores artifacts on a multi-dimensional rubric
-- Issues PASS/CONDITIONAL/FAIL verdicts
-- Identifies gaps, inconsistencies, and accessibility issues
-- Ensures design decisions carry forward through the pipeline
+---
 
-## Hooks included
+## What It Does
 
-| Hook | Event | What it does |
-|------|-------|-------------|
-| **Phase artifact detection** | `SessionStart` | Scans for all lifecycle artifacts (research brief, IA, wireframes, UX spec, UI design) to understand what phase you're in |
-| **Review verdict** | `Stop` | Surfaces the review verdict and score when the session ends |
+The **Design Reviewer** agent is the quality gate for your design process. It evaluates artifacts from any phase of the UI lifecycle — research briefs, wireframes, visual designs, UX specs — against phase-specific quality criteria and design best practices.
 
-## Install
+Each review produces a scored verdict with detailed, actionable feedback. It checks for consistency with prior phase artifacts, adherence to design principles, accessibility compliance, and overall quality. Issues are categorized by severity with specific recommendations.
 
-### Via Copilot CLI
-```bash
-copilot plugin install SufficientDaikon/copilot-design-reviewer
-```
+Use it between lifecycle phases to ensure each artifact meets the quality bar before progressing, or use it standalone to get expert critique on any design artifact.
 
-### Via VS Code settings
+## Features
 
-Clone the repo and add to your `settings.json`:
-```json
-"chat.plugins.paths": {
-    "/path/to/copilot-design-reviewer": true
-}
-```
+- ✅ Phase-specific quality evaluation criteria
+- ✅ Scored verdicts with severity-categorized findings
+- ✅ Consistency checking against prior lifecycle artifacts
+- ✅ Actionable feedback with specific improvement recommendations
 
-### Via local path
-```bash
-git clone https://github.com/SufficientDaikon/copilot-design-reviewer.git
-copilot plugin install ./copilot-design-reviewer
-```
+## Installation
+
+1. Install the [SDD VS Code Agents](https://github.com/SufficientDaikon/sdd-vscode-agents) extension
+2. Open VS Code Copilot Chat
+3. Use `@design-reviewer` to invoke this agent
 
 ## Usage
 
-Switch to the **design-reviewer** agent in VS Code chat, then:
 ```
-Review the wireframes in wireframes/ against the IA document
-```
-**Expected output**: A scored review with PASS/CONDITIONAL/FAIL verdict and actionable feedback.
-
-## Pipeline position
-
-```
-Each phase -> **design-reviewer** -> next phase
+@design-reviewer Review the wireframes against the IA document for quality
 ```
 
-## Full collection
+## Part of the SDD Agent Suite
 
-This agent works best as part of the full SDD + UI/UX pipeline. Install all 13 agents:
+This agent is one of 13 specialized Copilot Chat participants in the [SDD VS Code Agents](https://github.com/SufficientDaikon/sdd-vscode-agents) ecosystem.
 
-```bash
-copilot plugin install SufficientDaikon/sdd-vscode-agents
-```
-
-See the [full collection](https://github.com/SufficientDaikon/sdd-vscode-agents) for documentation and the complete agent list.
+| Agent | Role |
+|---|---|
+| **spec-writer** | Specification Architect |
+| **implementer** | Implementation Engineer |
+| **reviewer** | Compliance Reviewer |
+| **packager** | Package Engineer |
+| **ui-lifecycle-master** | UI Lifecycle Orchestrator |
+| **ux-research** | UX Researcher |
+| **info-arch** | Information Architect |
+| **wireframe** | Wireframe Designer |
+| **ui-design** | Visual Designer |
+| **ux-design** | UX Designer |
+| **frontend-impl** | Frontend Engineer |
+| **design-reviewer** | Design Reviewer |
+| **ux-testing** | UX Tester |
 
 ## License
 
